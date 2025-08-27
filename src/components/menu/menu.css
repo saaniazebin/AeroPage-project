@@ -1,0 +1,29 @@
+.menu_bg .contact Button{
+    background: #EA580C;
+    padding: 18px 59px 18px 107px;
+    border-radius: 20px;
+}
+
+
+@media (max-width: 992px) { 
+    .menu_bg button .icon{
+        border: 2px solid transparent;
+        margin-right: 100px;
+    }
+    .navbar-toggler:focus {
+	text-decoration: none;
+	outline: 0;
+	box-shadow: 0 0 0 transparent;
+}
+
+
+    .menu_bg .menu_icon{
+        color:black;
+    }
+    .ami{
+        text-align: center;
+    }
+    .menu_bg .contact{
+        text-align: center;
+    }
+ }

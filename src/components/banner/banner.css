@@ -1,0 +1,9 @@
+@media (max-width: 992px) { 
+    .banner .card_one{
+        margin-bottom: 30px !important;
+    }
+    .banner h1{
+        font-weight: 600;
+        width: 700px;
+    }
+}
